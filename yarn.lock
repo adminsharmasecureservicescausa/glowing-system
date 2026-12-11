@@ -25,6 +25,11 @@
   resolved "https://registry.yarnpkg.com/@iarna/toml/-/toml-2.2.5.tgz#b32366c89b43c6f8cefbdefac778b9c828e3ba8c"
   integrity sha512-trnsAYxU3xnS1gPHPyU961coFyLkh4gAD/0zQ5mymY4yOZ+CYvsPqUbOFSw0aDM4y0tV7tiFxL/1XfXPNC6IPg==
 
+"@photostructure/tz-lookup@^11.5.0":
+  version "11.8.0"
+  resolved "https://registry.yarnpkg.com/@photostructure/tz-lookup/-/tz-lookup-11.8.0.tgz#ed805243134747869c2fee3753bf3cbc40f29450"
+  integrity sha512-RvTkAjjWAfgvoaHVXugwi9XOw4rwyrL8wuqox4PwRLW9FZwpmPhNUY31MgY7k5avK6sbD9S7i1/rUtM4A310/g==
+
 "@sentry/core@6.11.0":
   version "6.11.0"
   resolved "https://registry.yarnpkg.com/@sentry/core/-/core-6.11.0.tgz#40e94043afcf6407a109be26655c77832c64e740"
@@ -97,6 +102,11 @@
   version "0.3.0"
   resolved "https://registry.yarnpkg.com/@tokenizer/token/-/token-0.3.0.tgz#fe98a93fe789247e998c75e74e9c7c63217aa276"
   integrity sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==
+
+"@types/luxon@^3.7.1":
+  version "3.7.6"
+  resolved "https://registry.yarnpkg.com/@types/luxon/-/luxon-3.7.6.tgz#1acddd4b0e58c8e53ce505a979936aaa81f2f222"
+  integrity sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==
 
 accepts@~1.3.8:
   version "1.3.8"
@@ -206,7 +216,12 @@ base64-js@^1.3.1, base64-js@^1.5.1:
   resolved "https://registry.yarnpkg.com/base64-js/-/base64-js-1.5.1.tgz#1b1b440160a5bf7ad40b650f095963481903930a"
   integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
 
-batch-cluster@^7.1.0, batch-cluster@~7.1.0:
+batch-cluster@^17.3.1:
+  version "17.3.1"
+  resolved "https://registry.yarnpkg.com/batch-cluster/-/batch-cluster-17.3.1.tgz#3e55c267a5ecb75105a9764fe583bef82564b337"
+  integrity sha512-/aWEgZKXgvEseV3WEIRyjDoFka9FTrpt5+FYCxn+giUgveGBKxWjz3cl26V3aD+1kvOBP3nmANZZfcXDmKzcAA==
+
+batch-cluster@~7.1.0:
   version "7.1.0"
   resolved "https://registry.yarnpkg.com/batch-cluster/-/batch-cluster-7.1.0.tgz#617949ffd4a25d03d4b5c185014a5dc0ce57934b"
   integrity sha512-DWFhsgL4S7QZ3EQN8bEdjSiLlTeh8z2L6vPpOhB7nEstyYk9Ox2rUl0r/x9Q8vpM23JMTJd51bGb/ImdOhf43w==
@@ -565,28 +580,29 @@ etag@~1.8.1:
   resolved "https://registry.yarnpkg.com/etag/-/etag-1.8.1.tgz#41ae2eeb65efa62268aebfea83ac7d79299b0887"
   integrity sha1-Qa4u62XvpiJorr/qg6x9eSmbCIc=
 
-exiftool-vendored.exe@12.28.0:
-  version "12.28.0"
-  resolved "https://registry.yarnpkg.com/exiftool-vendored.exe/-/exiftool-vendored.exe-12.28.0.tgz#0630279544dad4a61e15927c162ead0e036deb57"
-  integrity sha512-V8VhOgvqt7S1ipc9ygLhI66qMRutYpOXV7vK+ZtHco79UfM3uZ0kFeXsjKJrjQlCSe62SclUyDctBTURNHy4pA==
+exiftool-vendored.exe@13.57.0:
+  version "13.57.0"
+  resolved "https://registry.yarnpkg.com/exiftool-vendored.exe/-/exiftool-vendored.exe-13.57.0.tgz#ab3b772a722c07d8efc2bd5b32c2f93a5fd3f1f9"
+  integrity sha512-9ENCWzUiFy6F/O4jSX50ygSGrTOtvoqJFWE0zAOl7VL/EFooLWNF0LkaNSox0ibbIsQz5rWSKi0TPlEbF4qBIw==
 
-exiftool-vendored.pl@12.28.0:
-  version "12.28.0"
-  resolved "https://registry.yarnpkg.com/exiftool-vendored.pl/-/exiftool-vendored.pl-12.28.0.tgz#c39b4afd9c126653f05d09b79dbdb728c79a9290"
-  integrity sha512-XoQEW7iV81hGekY5k+hx17MpsTpLuWwXrRTPKUdDJnn6Ki+EvBv45Pcj/5xhYXf8OEzfcmigyVt4xRliXX1mOg==
+exiftool-vendored.pl@13.57.0:
+  version "13.57.0"
+  resolved "https://registry.yarnpkg.com/exiftool-vendored.pl/-/exiftool-vendored.pl-13.57.0.tgz#91971a143e7a63501b82c4c69ac3603a24c61c88"
+  integrity sha512-7HYhrIygbfKD+E/sUF9L8YEs7qCEFLFWKoeevJllnD9jxVvZ09tfFsjbBPQ7SAgGwWSHW//SVULFHLgrO8JsBw==
 
-exiftool-vendored@~15.2.0:
-  version "15.2.0"
-  resolved "https://registry.yarnpkg.com/exiftool-vendored/-/exiftool-vendored-15.2.0.tgz#4584145327dc4bceecb72717f2cc203d3386a8af"
-  integrity sha512-cdew3I77TP4Qbz4Erq2Y9yXlIPhg7xm42r4DPQhJ4vvHnbi1I9f0NmhOIfHWR80kwLJB8erLMyukUyyHQSz2ag==
+exiftool-vendored@~35.19.0:
+  version "35.19.0"
+  resolved "https://registry.yarnpkg.com/exiftool-vendored/-/exiftool-vendored-35.19.0.tgz#7a8120d6dd675101807032c223c8873d4d36be57"
+  integrity sha512-c7/W5VA0f2XKllRgFSBOoTSRMlRVn13QT/TudOS3RN64VRfcj51vQQcRwtmdwYuRrzRf7lsh6gCQpmm3vr8Lww==
   dependencies:
-    batch-cluster "^7.1.0"
+    "@photostructure/tz-lookup" "^11.5.0"
+    "@types/luxon" "^3.7.1"
+    batch-cluster "^17.3.1"
     he "^1.2.0"
-    luxon "^1.27.0"
-    tz-lookup "^6.1.25"
+    luxon "^3.7.2"
   optionalDependencies:
-    exiftool-vendored.exe "12.28.0"
-    exiftool-vendored.pl "12.28.0"
+    exiftool-vendored.exe "13.57.0"
+    exiftool-vendored.pl "13.57.0"
 
 expand-template@^2.0.3:
   version "2.0.3"
@@ -1012,7 +1028,12 @@ lru_map@^0.3.3:
   resolved "https://registry.yarnpkg.com/lru_map/-/lru_map-0.3.3.tgz#b5c8351b9464cbd750335a79650a0ec0e56118dd"
   integrity sha1-tcg1G5Rky9dQM1p5ZQoOwOVhGN0=
 
-luxon@^1.27.0, luxon@~1.28.0:
+luxon@^3.7.2:
+  version "3.7.2"
+  resolved "https://registry.yarnpkg.com/luxon/-/luxon-3.7.2.tgz#d697e48f478553cca187a0f8436aff468e3ba0ba"
+  integrity sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==
+
+luxon@~1.28.0:
   version "1.28.0"
   resolved "https://registry.yarnpkg.com/luxon/-/luxon-1.28.0.tgz#e7f96daad3938c06a62de0fb027115d251251fbf"
   integrity sha512-TfTiyvZhwBYM/7QdAVDh+7dBTBA29v4ik0Ce9zda3Mnf8on1S5KJI8P2jKFZ8+5C0jhmr0KwJEO/Wdpm0VeWJQ==
@@ -1933,11 +1954,6 @@ type-is@~1.6.17, type-is@~1.6.18:
   dependencies:
     media-typer "0.3.0"
     mime-types "~2.1.24"
-
-tz-lookup@^6.1.25:
-  version "6.1.25"
-  resolved "https://registry.yarnpkg.com/tz-lookup/-/tz-lookup-6.1.25.tgz#34d68a7e1ccfcb51f29a9893d2d48e4118d873cd"
-  integrity sha512-fFewT9o1uDzsW1QnUU1ValqaihFnwiUiiHr1S79/fxOzKXYYvX+EHeRnpvQJ9B3Qg67wPXT6QF2Esc4pFOrvLg==
 
 uid-safe@~2.1.5:
   version "2.1.5"
